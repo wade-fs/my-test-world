@@ -15,5 +15,6 @@
     "quest_engine": true,
     "mvvm_ui": true
   },
-  "mudlib_id": "my-test-world"
+  "mudlib_id": "my-test-world",
+  "publish": "mud.1li.tw"
 }
