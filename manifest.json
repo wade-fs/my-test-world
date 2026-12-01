@@ -1,0 +1,19 @@
+{
+  "manifest_version": 1,
+  "world_id": "my-test-world",
+  "version": "0.1.0",
+  "requires": {
+    "driver_api": 1
+  },
+  "name": "我的測試空間",
+  "start_room": "/rooms/start",
+  "rating": "general",
+  "features": {
+    "platform_auth": true,
+    "json_rooms": true,
+    "json_npcs": true,
+    "quest_engine": true,
+    "mvvm_ui": true
+  },
+  "mudlib_id": "my-test-world"
+}
